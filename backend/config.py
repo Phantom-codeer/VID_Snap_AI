@@ -1,1 +1,7 @@
-ELEVENLABS_API_KEY = "sk_ed5194e19b319c6dee9a658c6cb4b93966ce59251b01974a"
+import os
+from dotenv import load_dotenv
+
+# The key is read from the environment or a local .env file. Never commit it.
+load_dotenv()
+
+ELEVENLABS_API_KEY = os.getenv("ELEVENLABS_API_KEY")
